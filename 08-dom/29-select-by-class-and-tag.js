@@ -1,4 +1,8 @@
 const SUBTITLE_SELECTOR = '.section-title';
+// "querySelector" returns only the first element that matches.
+// If the page has several paragraphs, the others are left unchanged.
+// A tag selector is riskier than an id because many elements share the
+// same tag, so it can pick the wrong one. An id or class is safer.
 const PARAGRAPH_SELECTOR = 'p';
 
 const NEW_SUBTITLE_TEXT = 'Subtitle Updated!';
